@@ -66,7 +66,7 @@
 
 Aifleet (aifleet.com) is a technology-driven, full-stack trucking carrier founded in 2020 and headquartered in Austin, Texas. The company describes itself as the first full-stack, AI-driven carrier, pairing company drivers with proprietary AI algorithms and its own Transportation Management System (TMS) to optimize truck utilization, routing, load matching, fuel usage, and scheduling across the roughly $400B U.S. freight sector. Aifleet emphasizes a driver-centric model — better pay, predictable schedules, and reduced wait times — alongside shipper-facing services with proactive tracking updates and predictive ETAs. It has raised roughly $50M since founding (Series A 2021, venture round 2023, Series B 2024) from investors including Obvious Ventures, Ibex Investors, Volvo Group Venture Capital, Compound, and Heron Rock. Aifleet is a logistics service provider rather than a developer-facing API platform; as of this profile it publishes no public API, developer portal, SDKs, or OpenAPI definition.
 
-**Areas:** Company · Trucking · Logistics · Freight · Transportation · Supply Chain · FreightTech · Artificial Intelligence
+**Areas:** Company · Trucking · Logistics · Freight · Transportation · Supply Chain · Freight Tech · Artificial Intelligence
 
 ## AI Fleet on APIs.io
 
@@ -80,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ai Fleet Domain Security](https://apis.io/security/ai-fleet/ai-fleet-domain-security/)
+- [AI Fleet Domain Security](https://apis.io/security/ai-fleet/ai-fleet-domain-security/)
 
 ## Where to find this API
 
@@ -90,19 +90,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://aifleet.com/faqs)
 - [Blog](https://aifleet.com/insights)
 - [Privacy policy](https://aifleet.com/privacy)
+- [GitHub](https://github.com/theaifleet)
 
 ## API Evangelist rating
 
-**Kin Score 7.4** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 7.7** — minimal · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 0.0 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 10.5 |
+| Access clarity | 12.8 |
 
 **Agent readiness 0.0** — human-only
 
@@ -127,8 +128,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 9.1** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 3.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ai-fleet/](https://apis.io/providers/ai-fleet/).
 
